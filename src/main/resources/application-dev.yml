@@ -1,0 +1,10 @@
+app:
+  llm:
+    enabled: false
+    api-key:
+  cli:
+    enabled: false
+
+logging:
+  level:
+    com.example.agentassistant: DEBUG

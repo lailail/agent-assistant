@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: agent-assistant
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+app:
+  cli:
+    enabled: false
+    interactive: false
+    prompt:
+  llm:
+    enabled: false
+    provider: openai-compatible
+    base-url: https://api.openai.com/v1
+    api-key:
+    model-name: gpt-4o-mini
+    temperature: 0.2
+  storage:
+    data-dir: data
+
+logging:
+  level:
+    com.example.agentassistant: INFO
